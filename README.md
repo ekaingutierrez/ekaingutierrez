@@ -10,10 +10,10 @@ I specialize in Data Science and Data Analysis. I build data pipelines and appli
 * **Data & ML:** Pandas, NumPy, Scikit-learn, Spatial Analytics
 * **Concepts:** Data Engineering, Predictive Modeling, Applied AI
 
-### Currently working on
+### What I focus on
 
-* **Basketball Tracking & Shot Quality:** Building a kinetic residual model on 25 fps Liga ACB spatial tracking data to measure defensive closeout impact beyond static distance.
-* **Mobile Gaming Analytics (Puzztime):** Analyzing player behavior and retention patterns in a real-world studio project.
-* **Banking Analytics (Laboral Kutxa):** Polishing an applied financial data project before publishing it here.
+* **End-to-End Pipelines:** Turning messy, multi-source operational data into clean, reproducible analytical datasets.
+* **Decision-Oriented Modeling:** Building predictive and risk models evaluated with strict, leakage-free validation rather than vanity metrics.
+* **Cross-Domain Analytics:** Applying statistical and ML methods to real-world problems across retail, finance, logistics, and sports.
 
 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/ekaingutierrezmendizabal)
